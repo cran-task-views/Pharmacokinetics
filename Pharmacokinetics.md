@@ -131,6 +131,9 @@ In many phase I trials, the design goal is to find the dose associated with a ce
 `r pkg("wnl")`:
 This is a set of minimization tools (maximum likelihood estimation and least square fitting) to solve examples in the Johan Gabrielsson and Dan Weiner's book "Pharmacokinetic and Pharmacodynamic Data Analysis - Concepts and Applications" 5th ed. (ISBN:9198299107). Examples include linear and nonlinear compartmental model, turn-over model, single or multiple dosing bolus/infusion/oral models, allometry, toxicokinetics, reversible metabolism, in-vitro/in-vivo extrapolation, enterohepatic circulation, metabolite modeling, Emax model, inhibitory model, tolerance model, oscillating response model, enantiomer interaction model, effect compartment model, drug-drug interaction model, receptor occupancy model, and rebound phenomena model.
 
+`r pkg("zusbml")`:
+Reads Systems Biology Markup Language (SBML) models, the exchange format for many systems pharmacology and QSP models, writes them back as SBML Level 3 Version 2, and derives the states, initial values, right-hand sides and events an ODE solver needs. Derived models run with 'deSolve', events included, or can be exported as 'rxode2' model text (continuous part only).
+
 ## NONMEM modeling support
 
 The NONMEM package is often used for pharmacometric modeling.  Several packages are specifically available to support NONMEM-related modeling.  Packages that work with NONMEM but also work with other modeling software are described in the general modeling section above.
